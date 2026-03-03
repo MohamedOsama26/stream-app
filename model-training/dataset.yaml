@@ -1,0 +1,21 @@
+# dataset.yaml — YOLOv8 dataset configuration
+#
+# Run convert_coco_to_yolo.py first to generate the .txt label files,
+# then run train.py.
+#
+# YOLOv8 resolves label paths by replacing the last "/images/" segment
+# in the image path with "/labels/", so:
+#   dataset/images/train/images/*.jpg  →  dataset/images/train/labels/*.txt
+
+path: ../dataset/images   # root directory
+train: train/images       # images at <root>/train/images/
+val:   val/images         # images at <root>/val/images/
+
+# Number of classes
+nc: 3
+
+# Class names — must match the order produced by convert_coco_to_yolo.py
+names:
+  - "33-GHz-Digital-Phosphor-Oscilloscope;-4-analogue-channels"
+  - "6-Series-B-MSO-Mixed-Signal-Oscilloscope"
+  - "Arbitrary-Function-Generators"

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Scientific Device Detector</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Camera + overlay container -->
+  <div id="video-container">
+    <video id="video" autoplay muted playsinline></video>
+    <canvas id="overlay"></canvas>
+
+    <!-- Status badge (top-left) -->
+    <div id="status-badge" class="badge badge--connecting">Connecting...</div>
+  </div>
+
+  <!-- Popup card (slides up from bottom when device detected) -->
+  <div id="popup" class="popup hidden" role="button" tabindex="0" aria-label="View device details">
+    <div class="popup__header">
+      <img id="popup-img" class="popup__img" src="" alt="" />
+      <div class="popup__title-group">
+        <span id="popup-category" class="popup__category"></span>
+        <h2 id="popup-name" class="popup__name"></h2>
+      </div>
+      <span class="popup__arrow">›</span>
+    </div>
+    <p id="popup-description" class="popup__description"></p>
+  </div>
+
+  <!-- Full detail modal -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+    <div class="modal__backdrop"></div>
+    <div class="modal__card">
+      <button id="modal-close" class="modal__close" aria-label="Close">&times;</button>
+      <img id="modal-img" class="modal__img" src="" alt="" />
+      <span id="modal-category" class="modal__category"></span>
+      <h2 id="modal-name" class="modal__name"></h2>
+      <p id="modal-description" class="modal__description"></p>
+      <div class="modal__uses">
+        <h3>Common Uses</h3>
+        <ul id="modal-uses-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts (order matters) -->
+  <script src="js/config.js"></script>
+  <script src="js/overlay.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/websocket.js"></script>
+  <script src="js/camera.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

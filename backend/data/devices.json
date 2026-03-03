@@ -1,0 +1,218 @@
+{
+  "33-ghz-digital-phosphor-oscilloscope;-4-analogue-channels": {
+    "name": "33 GHz Digital Phosphor Oscilloscope (4-channel)",
+    "category": "Measurement",
+    "description": "A high-bandwidth 33 GHz Digital Phosphor Oscilloscope with 4 analogue channels. Captures and displays ultra-fast electrical signals with exceptional clarity using phosphor display technology.",
+    "uses": [
+      "High-speed signal integrity testing",
+      "RF and microwave signal analysis",
+      "Serial data debugging",
+      "Advanced electronics research"
+    ],
+    "image_url": ""
+  },
+  "6-series-b-mso-mixed-signal-oscilloscope": {
+    "name": "6 Series B MSO Mixed Signal Oscilloscope",
+    "category": "Measurement",
+    "description": "The 6 Series B MSO is a mixed signal oscilloscope that combines analogue channels with digital logic inputs, enabling simultaneous capture of analogue waveforms and digital bus signals.",
+    "uses": [
+      "Embedded systems debugging",
+      "Digital and analogue signal correlation",
+      "Protocol decoding (I2C, SPI, UART)",
+      "Power electronics analysis"
+    ],
+    "image_url": ""
+  },
+  "arbitrary-function-generators": {
+    "name": "Arbitrary Function Generator",
+    "category": "Electronics",
+    "description": "An arbitrary function generator creates user-defined or standard waveforms (sine, square, triangle, arbitrary) across a wide frequency range, used to stimulate circuits under test.",
+    "uses": [
+      "Circuit stimulus and testing",
+      "Waveform simulation",
+      "Frequency sweep and modulation",
+      "Sensor and transducer simulation"
+    ],
+    "image_url": ""
+  },
+  "oscilloscope": {
+    "name": "Oscilloscope",
+    "category": "Measurement",
+    "description": "An oscilloscope displays electrical signal waveforms as a function of time on a screen, allowing engineers and scientists to observe the change of an electrical signal over time.",
+    "uses": [
+      "Signal waveform analysis",
+      "Electronics circuit debugging",
+      "Frequency and amplitude measurement",
+      "Physics and engineering labs"
+    ],
+    "image_url": ""
+  },
+  "microscope": {
+    "name": "Microscope",
+    "category": "Imaging",
+    "description": "A microscope is an optical instrument used to see objects that are too small for the naked eye. It magnifies specimens using lenses and light to reveal microscopic structures.",
+    "uses": [
+      "Biological cell examination",
+      "Microbiology research",
+      "Material surface inspection",
+      "Medical diagnosis"
+    ],
+    "image_url": ""
+  },
+  "centrifuge": {
+    "name": "Centrifuge",
+    "category": "Separation",
+    "description": "A centrifuge is a laboratory device that rotates samples at high speed to separate substances of different densities. It uses centrifugal force to separate mixtures based on particle size and density.",
+    "uses": [
+      "Blood and urine sample separation",
+      "DNA/RNA isolation",
+      "Protein purification",
+      "Sedimentation analysis"
+    ],
+    "image_url": ""
+  },
+  "spectrometer": {
+    "name": "Spectrometer",
+    "category": "Analysis",
+    "description": "A spectrometer measures the spectrum of light or electromagnetic radiation. It disperses light into its component wavelengths to identify the chemical composition of materials.",
+    "uses": [
+      "Chemical composition analysis",
+      "Astronomical observations",
+      "Environmental monitoring",
+      "Quality control in manufacturing"
+    ],
+    "image_url": ""
+  },
+  "ph_meter": {
+    "name": "pH Meter",
+    "category": "Measurement",
+    "description": "A pH meter is an electronic device used to measure the acidity or alkalinity (pH) of a solution. It uses an electrochemical probe to provide precise pH readings.",
+    "uses": [
+      "Chemical reaction monitoring",
+      "Water quality testing",
+      "Food and beverage production",
+      "Soil analysis in agriculture"
+    ],
+    "image_url": ""
+  },
+  "multimeter": {
+    "name": "Multimeter",
+    "category": "Measurement",
+    "description": "A multimeter is a measuring instrument that combines several measurement functions, typically voltage, current, and resistance. It is essential for electronics testing and troubleshooting.",
+    "uses": [
+      "Voltage and current measurement",
+      "Resistance and continuity testing",
+      "Electronics circuit diagnosis",
+      "Battery testing"
+    ],
+    "image_url": ""
+  },
+  "power_supply": {
+    "name": "Power Supply",
+    "category": "Electronics",
+    "description": "A laboratory power supply converts mains electricity to a controlled, adjustable DC voltage and current output. It provides stable power for electronic experiments and device testing.",
+    "uses": [
+      "Powering electronic circuits",
+      "Battery charging research",
+      "Component stress testing",
+      "Electronics prototyping"
+    ],
+    "image_url": ""
+  },
+  "function_generator": {
+    "name": "Function Generator",
+    "category": "Electronics",
+    "description": "A function generator is an electronic instrument that generates various types of electrical waveforms — such as sine, square, and triangle waves — over a wide range of frequencies.",
+    "uses": [
+      "Waveform generation for circuit testing",
+      "Audio frequency testing",
+      "Signal simulation",
+      "Calibrating measuring instruments"
+    ],
+    "image_url": ""
+  },
+  "bunsen_burner": {
+    "name": "Bunsen Burner",
+    "category": "Heating",
+    "description": "A Bunsen burner is a common laboratory gas burner that produces a single open flame. It is used for heating, sterilisation, and combustion experiments in chemistry and biology labs.",
+    "uses": [
+      "Heating chemical solutions",
+      "Sterilising laboratory equipment",
+      "Flame tests for element identification",
+      "General chemistry experiments"
+    ],
+    "image_url": ""
+  },
+  "thermometer": {
+    "name": "Thermometer",
+    "category": "Measurement",
+    "description": "A laboratory thermometer measures temperature with high precision. Digital or liquid-in-glass designs are common, covering a wide temperature range for scientific experiments.",
+    "uses": [
+      "Temperature monitoring in reactions",
+      "Melting and boiling point determination",
+      "Environmental studies",
+      "Quality control testing"
+    ],
+    "image_url": ""
+  },
+  "spectrophotometer": {
+    "name": "Spectrophotometer",
+    "category": "Analysis",
+    "description": "A spectrophotometer measures how much light a chemical substance absorbs at each wavelength. It is widely used in biochemistry and molecular biology to quantify concentration of solutions.",
+    "uses": [
+      "Protein and DNA concentration measurement",
+      "Enzyme activity assays",
+      "Colorimetric analysis",
+      "Water quality analysis"
+    ],
+    "image_url": ""
+  },
+  "analytical_balance": {
+    "name": "Analytical Balance",
+    "category": "Measurement",
+    "description": "An analytical balance is a highly sensitive weighing instrument designed to measure mass to high precision, typically to 0.0001 g. It is enclosed in a draft shield to prevent air currents from affecting readings.",
+    "uses": [
+      "Precise chemical mass measurement",
+      "Preparation of standard solutions",
+      "Pharmaceutical compound weighing",
+      "Quality control gravimetry"
+    ],
+    "image_url": ""
+  },
+  "pipette": {
+    "name": "Pipette",
+    "category": "Liquid Handling",
+    "description": "A pipette is a laboratory tool used to transport a measured volume of liquid. Micropipettes allow precise transfer of very small volumes (microliters) and are fundamental to molecular biology and chemistry.",
+    "uses": [
+      "Precise liquid volume transfer",
+      "PCR and DNA sample preparation",
+      "Cell culture work",
+      "Serial dilution preparation"
+    ],
+    "image_url": ""
+  },
+  "electron_microscope": {
+    "name": "Electron Microscope",
+    "category": "Imaging",
+    "description": "An electron microscope uses a beam of electrons instead of light to image specimens, achieving magnifications thousands of times greater than optical microscopes and revealing nanoscale structures.",
+    "uses": [
+      "Nanomaterial characterisation",
+      "Virus and organelle imaging",
+      "Semiconductor inspection",
+      "Materials science research"
+    ],
+    "image_url": ""
+  },
+  "nmr_spectrometer": {
+    "name": "NMR Spectrometer",
+    "category": "Analysis",
+    "description": "A Nuclear Magnetic Resonance (NMR) spectrometer determines the structure of organic molecules by detecting the magnetic properties of atomic nuclei. It is a cornerstone of organic chemistry and biochemistry.",
+    "uses": [
+      "Organic compound structure determination",
+      "Drug discovery and development",
+      "Protein structure analysis",
+      "Metabolomics research"
+    ],
+    "image_url": ""
+  }
+}

@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+websockets
+torch==2.0.1 --index-url https://download.pytorch.org/whl/cpu
+ultralytics
+pillow
+numpy
+python-multipart
+python-dotenv
+aiofiles

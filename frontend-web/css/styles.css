@@ -1,0 +1,270 @@
+/* ── Reset & base ─────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background: #000;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #fff;
+}
+
+/* ── Video container ──────────────────────────────────────── */
+#video-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+#video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* ── Status badge ─────────────────────────────────────────── */
+.badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  z-index: 5;
+  transition: background 0.3s;
+}
+
+.badge--connecting { background: rgba(255, 165, 0, 0.85); }
+.badge--connected  { background: rgba(0, 200, 100, 0.85); }
+.badge--error      { background: rgba(220, 50, 50, 0.85); }
+
+/* ── Popup card ───────────────────────────────────────────── */
+.popup {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  max-width: 560px;
+  background: rgba(18, 18, 24, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  padding: 18px 20px 28px;
+  z-index: 10;
+  cursor: pointer;
+  transform: translateY(0);
+  transition: transform 0.35s cubic-bezier(0.32, 0.72, 0, 1),
+              opacity 0.25s ease;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.popup.hidden {
+  transform: translateY(110%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.popup__header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 10px;
+}
+
+.popup__img {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  object-fit: cover;
+  background: #333;
+  flex-shrink: 0;
+}
+
+.popup__title-group {
+  flex: 1;
+  min-width: 0;
+}
+
+.popup__category {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #7eb8f7;
+  margin-bottom: 3px;
+}
+
+.popup__name {
+  font-size: 20px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.popup__arrow {
+  font-size: 26px;
+  color: rgba(255,255,255,0.35);
+  flex-shrink: 0;
+}
+
+.popup__description {
+  font-size: 13px;
+  line-height: 1.55;
+  color: rgba(255,255,255,0.65);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ── Modal ────────────────────────────────────────────────── */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  transition: opacity 0.25s ease;
+}
+
+.modal.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.modal__card {
+  position: relative;
+  background: #13131a;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  padding: 24px 24px 40px;
+  width: 100%;
+  max-width: 560px;
+  max-height: 88vh;
+  overflow-y: auto;
+  z-index: 1;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.modal__close {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  background: rgba(255,255,255,0.1);
+  border: none;
+  color: #fff;
+  font-size: 22px;
+  line-height: 1;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.modal__close:hover { background: rgba(255,255,255,0.18); }
+
+.modal__img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 16px;
+  background: #222;
+  margin-bottom: 18px;
+  display: block;
+}
+
+.modal__img[src=""] {
+  display: none;
+}
+
+.modal__category {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.9px;
+  color: #7eb8f7;
+  margin-bottom: 6px;
+}
+
+.modal__name {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.modal__description {
+  font-size: 14px;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.75);
+  margin-bottom: 22px;
+}
+
+.modal__uses h3 {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: rgba(255,255,255,0.45);
+  margin-bottom: 10px;
+}
+
+.modal__uses ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.modal__uses li {
+  font-size: 14px;
+  color: rgba(255,255,255,0.8);
+  padding-left: 18px;
+  position: relative;
+}
+
+.modal__uses li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: #7eb8f7;
+}
+
+/* ── Bounding box label (drawn via canvas — kept in JS) ───── */
+/* Scrollbar styling for modal card */
+.modal__card::-webkit-scrollbar { width: 4px; }
+.modal__card::-webkit-scrollbar-track { background: transparent; }
+.modal__card::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.15); border-radius: 2px; }
